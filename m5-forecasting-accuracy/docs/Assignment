@@ -1,0 +1,34 @@
+When creating an AI system, you will need to discuss and demonstrate an understanding of the following in the final project:- 
+• The adoption of the System Engineering concepts especially the System Engineering Product Life Cycle when developing your AI system. 
+• Why the particular AI techniques are chosen for the AI system. 
+• Provide a detail description of the steps in creating the AI system. 
+• Describe and explain any data pre-processing and post-processing steps. Give reasons to justify why they are required for the different AI technique used. 
+• Why the kind of evaluation method you have chosen is suitable for evaluating your AI system (including the discussion of why such measurement is used) 
+• Justify your investigation and comparison results to recommend the best solution for your problem domain. 
+• Provide a deployment, integration and maintenance plan for your AI system to be used in real world situation. Include test plan and test results of the system including the testing of the sub-systems. 
+• Note that this project does not require you to provide results that are better than those in the literature or website. However, you need to demonstrate that you understand every step and justify them. You will need to discuss why such results could be acceptable for your AI system, and how you can improve it.
+
+Final Project Report and Code – Submission Requirements 
+A report should be organised as a scientific report under the following headings. Note: The following is only a suggestion, you are allowed to include more details to justify and explain your solution. 
+• Title: A line stating clearly the purpose of the AI System.  
+• Abstract: One paragraph giving a summary of the AI system, the innovation and uniqueness of the product, how the AI technique could enhance the whole system, the results and conclusions of your work.  
+• Introduction: Describe and discuss the application and the problem that your product can be used for. You need to demonstrate you understand the problem domain you are working on and why your AI system could help to improve the process or workflow. 
+• Background: Describe what prior experiments have been done on such a problem. Put the results of your reading to work. Briefly critique these works and say what you learn from each. Explain how you get the motivation or idea of the proposed AI product. Explain how this leads to your choice of the AI technique for your AI system, as detailed in the next section. 
+• System Engineering Product Life Cycle: Provide details on each stage of the project following the system engineering concepts and the product life cycle. 
+• The design and details of the whole system, including all sub-systems and why each sub-systems are necessary in the system. This include all the variables, input/output, interaction between the subsystems, as well a complete test plan for the system (including the testing of the sub-systems). 
+• AI Technique: Give details of the algorithms, heuristics, you are using. Provide a detail description of any parameters you can use to optimise the AI technique. When necessary, give citations for the sources or research papers for these. Credit any other authors who you have cited, and make sure to be clear about what are your work. Provide the steps in creating the chosen AI techniques. Provide any listings of your code (or models) in the Appendix at the end. Please take note: You have to submit the code or model, and datasets such that your lecturer can repeat your steps here. If you use any (extra) libraries/frameworks to build your solution, it has to be clearly stated in the User Guide (not here). 
+• Evaluation Method. Explain how you will show that you have met the goal of your AI system. This might involve an analysis of the behaviour of your system’s operation, architecture, task and environment. Systematically manipulate one of these variables at a time and see how it influences the behaviour of your system. Alternatively, it might be important to measure the performance of your system using some direct score, measurement or index. Describe the data cases or specific environment you used and the steps you took to set up your experiment. Explain the measurements or observations you will use.  
+• Discussion: Interpret the results of the developed AI system for the reader. How can we understand what has happened? Was the outcome what you expected? What have you learned by doing the experiment? What went well, and what went poorly? What could be  one to improve the performance of the method in future? What is your conclusion? 
+• Acknowledgements (if needed): If you are given help or use code taken from some source, you may want to acknowledge these here. If you modify code obtained from the book or Internet, remember to observe the copyrights of the code obtained, and make proper reference to the author. If it’s a requirement for you to gain permission from the author of the code, please make sure you keep the copy of approval obtained and submit a copy with your report.  
+• References: You will need to provide appropriate references for the materials you have used. 
+• Appendix:  
+o One or more of these giving extra data, results etc. which is too long to go into the report.  
+o Include all prompts used to query the AI tools to seek help or information for the project – you can include screen shots for this. 
+• User Guide:  
+o The purpose of this is two-fold. One is to describe how to use your AI system. Secondly, describe how a developer can duplicate the steps you use in developing your system. 
+o If you are using an online tool (like Collaboratory) to build your AI system, you will need to detail all the steps of how you use it to build your system. You will need to provide screen-shots of the important steps. You should provide enough information in each stepfor your lecturer to re-generate your results to verify your report. 
+o If you are programming on your computer, you will need to provide brief but detailed instructions on how to compile, link, run and/or use the program. It should be clear enough for the lecturer to re-generate your results to verify your report. Include the 
+version numbers used. 
+o You will need to provide information about the datasets you are using and how you separate them into training, validation and test sets. 
+o You will lose mark if the results you produced cannot be re-generated by your lecturer/tutor 
+o You may fail your project if your AI system cannot be run on any computer – think about how to inform your users to install on their machine and run it. 
