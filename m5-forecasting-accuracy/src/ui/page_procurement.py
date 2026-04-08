@@ -156,7 +156,7 @@ def render_page(model, store_df: pd.DataFrame, sales_dict: dict, lt_cfg: dict):
     
     for r in recs[:20]:
         with st.expander(f"🔴 SKU: {r['item']}  |  Stock: {r['stock']}  |  AI Recommended Order: {r['order_qty']}"):
-            x_col1, x_col2 = st.columns([1, 1])
+            x_col1, x_col2, x_col3 = st.columns([1.5, 1, 1])
             with x_col1:
                 st.markdown("**Explainable AI (XAI)**")
                 st.info(f"Inventory (+Pending) drops below Safety Threshold.\n\n"
@@ -175,4 +175,12 @@ def render_page(model, store_df: pd.DataFrame, sales_dict: dict, lt_cfg: dict):
                         st.session_state.si_deliveries.append({
                             'item': r['item'], 'qty': qty, 'day': arr_date
                         })
+                        st.rerun()
+            with x_col3:
+                st.markdown("**Stock Adjustment**")
+                adj_form_key = f"adj_{r['item']}"
+                with st.form(adj_form_key):
+                    new_stock = st.number_input("Physical Count:", value=int(r['stock']), min_value=0, step=1)
+                    if st.form_submit_button("Update Shelf Stock"):
+                        st.session_state.si_inventory[r['item']] = new_stock
                         st.rerun()
